@@ -1,0 +1,8 @@
+recommendation,value_type,period,value,confidence,owner,next_step
+Move MRO buying to contracted suppliers (60/40 split),Hard savings,Per year,823622.387688499,High,Category lead,Confirm supplier capacity; brief Freeport and Conroe buyers
+"Move valve, electrical and other buying onto contracts",Hard savings,Per year,1288195.3299999998,Medium,Category lead + plant buyers,Return Lake Charles valve buying to Lone Star Valve
+Renew contracts on time; two-way steel index pricing,Hard savings,Per year,454165.8943369482,Medium,Category lead,Set contract expiry alerts; renegotiate piping escalation terms
+Prevent future overbilling with automatic invoice checks,Cost avoidance,Per year,1051491.5433666667,Medium,Procurement + Accounts payable,Build the invoice audit agent (Phase 8)
+Recover overbilled amounts from suppliers,Recovery,One-time,3154474.6300999997,High,Accounts payable,Send claims with invoice evidence
+Freeport pays invoices on the due date,Working capital,One-time,2457648.5079908674,High,Finance,Align Freeport payment runs with due dates
+Hold safety stock of critical spare parts,Working capital,One-time,-78316.31,High,Plant storerooms,Load reorder points into the ERP
